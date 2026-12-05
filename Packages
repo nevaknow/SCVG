@@ -1,0 +1,16 @@
+Package: com.82flex.trollvnc
+Version: 3.2-272+iosview1
+Architecture: iphoneos-arm64
+Maintainer: 82Flex <82flex@gmail.com>
+Installed-Size: 5832
+Depends: firmware (>= 14.0), preferenceloader
+Filename: debs/iOSView-iPhone-rootless.deb
+Size: 1504712
+MD5sum: 19b9b80b3f521f9b2a3b20138d95dfd4
+SHA1: 614e649dbf86893f32da53d666976d0e78c96805
+SHA256: ca6b39ec2f68170ff451ee94f57902d25ddd5a3d863a1a592b8d2eae39c0535d
+Section: Tweaks
+Description: TrollVNC is a VNC server for iOS devices, allowing remote access and control of the device’s screen.
+Author: 82Flex <82flex@gmail.com>
+Name: TrollVNC (iOSView H.264)
+

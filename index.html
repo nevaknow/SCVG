@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCVG — Sileo Repository</title>
+<style>
+body{font:16px system-ui,sans-serif;background:#f2f6f5;color:#172a24;margin:0;padding:24px}
+main{max-width:620px;margin:8vh auto;background:white;border:1px solid #dce7e2;border-radius:16px;padding:32px}
+h1{font-size:42px;margin:0;color:#12734e}a{color:#12734e} .cta{display:inline-block;background:#12734e;color:white;border-radius:8px;padding:12px 20px;text-decoration:none;font-weight:bold}
+code{overflow-wrap:anywhere} small{color:#50635a}
+</style></head><body><main>
+<h1>SCVG</h1><p>Kho gói jailbreak iOS — Sileo</p>
+<p>Thêm địa chỉ trang này vào Sources trong Sileo.</p>
+<p><code id="repo"></code></p><p><a id="add" class="cta" href="#">Thêm vào Sileo</a></p>
+<small>Chỉ cài đặt gói phù hợp với thiết bị của bạn. <a href="Packages">Danh sách gói</a></small>
+<script>
+const u = new URL("./", location.href).href;
+document.getElementById("repo").textContent = u;
+document.getElementById("add").href = "sileo://source/" + encodeURIComponent(u);
+</script></main></body></html>
